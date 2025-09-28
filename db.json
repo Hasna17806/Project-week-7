@@ -1,0 +1,14 @@
+{
+  "blogs": [
+    { 
+    "id": 1, 
+    "title": "First Blog", 
+    "body": "This is my first blog post"
+   },
+  { 
+      "id": 2,
+       "title": "Second Blog",
+        "body": "This is another blog post"
+   }
+  ]
+}
